@@ -1,4 +1,5 @@
 {
+  "mcpName": "ai.parallel/search-mcp",
   "dependencies": {
     "simplerauth-client": "0.0.20"
   }
