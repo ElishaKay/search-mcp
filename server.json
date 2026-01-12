@@ -5,43 +5,43 @@
   "title": "Parallel Search MCP",
   "icons": [
     {
-      "src": "https://assets.p0web.com/white-parallel-symbol-270.png",
+      "src": "https://assets.parallel.ai/white-parallel-symbol-270.png",
       "mimeType": "image/png",
       "sizes": ["270x270"],
       "theme": "dark"
     },
     {
-      "src": "https://assets.p0web.com/white-parallel-symbol-520.png",
+      "src": "https://assets.parallel.ai/white-parallel-symbol-520.png",
       "mimeType": "image/png",
       "sizes": ["520x520"],
       "theme": "dark"
     },
     {
-      "src": "https://assets.p0web.com/white-parallel-symbol-1080.png",
+      "src": "https://assets.parallel.ai/white-parallel-symbol-1080.png",
       "mimeType": "image/png",
       "sizes": ["1080x1080"],
       "theme": "dark"
     },
     {
-      "src": "https://assets.p0web.com/white-parallel-symbol-1080.svg",
+      "src": "https://assets.parallel.ai/white-parallel-symbol-1080.svg",
       "mimeType": "image/svg+xml",
       "sizes": ["any"],
       "theme": "dark"
     },
     {
-      "src": "https://assets.p0web.com/dark-parallel-symbol-270.png",
+      "src": "https://assets.parallel.ai/dark-parallel-symbol-270.png",
       "mimeType": "image/png",
       "sizes": ["270x270"],
       "theme": "light"
     },
     {
-      "src": "https://assets.p0web.com/dark-parallel-symbol-540.png",
+      "src": "https://assets.parallel.ai/dark-parallel-symbol-540.png",
       "mimeType": "image/png",
       "sizes": ["540x540"],
       "theme": "light"
     },
     {
-      "src": "https://assets.p0web.com/dark-parallel-symbol-1080.svg",
+      "src": "https://assets.parallel.ai/dark-parallel-symbol-1080.svg",
       "mimeType": "image/svg+xml",
       "sizes": ["any"],
       "theme": "light"
