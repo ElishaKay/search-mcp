@@ -2,6 +2,10 @@
 
 The **Parallel Search MCP** allows using Parallel Search API from within any MCP-compatible LLM client. It is meant for daily use for everyday smaller web-search tasks. Please read [our MCP docs here](https://docs.parallel.ai/integrations/mcp/getting-started) for more details.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/parallel-web-search-mcp).
+
 ## Installation
 
 The official installation instructions can be found [here](https://docs.parallel.ai/integrations/mcp/installation).
